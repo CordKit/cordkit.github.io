@@ -1,0 +1,1 @@
+import"./element.ALDPGgRu.js";for(let e of document.querySelectorAll(`cordkit-preview[data-astro-example]`)){let t=e.previousElementSibling?.querySelector(`input`),n=JSON.parse(e.getAttribute(`payload`)??`null`)?.author;t?.addEventListener(`input`,()=>{e.setAttribute(`payload`,JSON.stringify({author:n,content:t.value}))})}

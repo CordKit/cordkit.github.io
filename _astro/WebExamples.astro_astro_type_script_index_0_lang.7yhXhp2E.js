@@ -1,0 +1,1 @@
+import"./element.ALDPGgRu.js";var e=document.querySelector(`.live-web #message`),t=document.querySelector(`.live-web #preview`);if(e&&t){let n=()=>t.setAttribute(`payload`,JSON.stringify({author:`Maya`,content:e.value}));e.addEventListener(`input`,n),n()}
